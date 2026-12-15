@@ -6,6 +6,8 @@ couriers enter the 100 m radius of stores.
 
 Store locations are provided in a JSON file: `src/main/resources/stores.json`.
 
+See [Courier Tracking — Extended](https://github.com/emreaydn2002/courier-tracking-extended) for the version with JPA persistence and Liquibase migrations.
+
 ---
 
 ## 1. Tech Stack
