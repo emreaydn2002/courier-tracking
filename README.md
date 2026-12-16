@@ -1,5 +1,7 @@
 # Courier Tracking
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 A simple RESTful web application written in Java & Spring Boot that tracks courier
 locations, calculates the total travel distance of each courier, and logs when
 couriers enter the 100 m radius of stores.
@@ -361,3 +363,7 @@ Controllers and services work with repositories, not with storage details.
 - Expose an endpoint listing all stores.
 - Add authentication / API key support.
 - Containerize with Docker for easier deployment.
+
+## License
+
+Original project code is available under the [MIT License](LICENSE). See [Third-Party Notices](THIRD_PARTY_NOTICES.md) for separately licensed or excluded materials.
